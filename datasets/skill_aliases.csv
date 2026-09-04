@@ -1,0 +1,165 @@
+canonical_skill,alias
+Python,python
+Python,python3
+Python,py
+Java,java
+Java,oracle java
+JavaScript,javascript
+JavaScript,js
+TypeScript,typescript
+TypeScript,ts
+C++,c++
+C++,cpp
+C#,c sharp
+C#,csharp
+SQL,sql
+SQL,structured query language
+SQL,structured query language sql
+SQL Server,microsoft sql server
+HTML,html
+HTML,html5
+CSS,css
+CSS,css3
+React,react
+React,reactjs
+React,react.js
+Node.js,node.js
+Node.js,nodejs
+Node.js,node
+Express.js,express.js
+Express.js,expressjs
+MongoDB,mongodb
+MongoDB,mongo db
+PostgreSQL,postgresql
+PostgreSQL,postgres
+MySQL,mysql
+Scikit-learn,scikit-learn
+Scikit-learn,sklearn
+Scikit-learn,scikit learn
+TensorFlow,tensorflow
+PyTorch,pytorch
+Pandas,pandas
+NumPy,numpy
+Docker,docker
+Kubernetes,kubernetes
+Kubernetes,k8s
+AWS,aws
+AWS,amazon web services
+AWS,amazon web services aws software
+Azure,azure
+Azure,microsoft azure
+Azure,microsoft azure software
+Git,git
+GitHub,github
+Machine Learning,machine learning
+Machine Learning,ml
+Artificial Intelligence,artificial intelligence
+Artificial Intelligence,ai
+Natural Language Processing,natural language processing
+Natural Language Processing,nlp
+Deep Learning,deep learning
+Data Analysis,data analysis
+Data Analysis,data analytics
+Data Visualization,data visualization
+Power BI,power bi
+Power BI,microsoft power bi
+PowerPoint,powerpoint
+PowerPoint,microsoft powerpoint
+Excel,excel
+Excel,microsoft excel
+Tableau,tableau
+REST API,rest api
+REST API,restful api
+REST API,restful apis
+CI/CD,ci/cd
+CI/CD,cicd
+CI/CD,continuous integration
+CI/CD,continuous deployment
+Spring Boot,spring boot
+Django,django
+Flask,flask
+Flutter,flutter
+Kotlin,kotlin
+Android Studio,android studio
+Firebase,firebase
+Selenium,selenium
+PyTest,pytest
+PyTest,py.test
+MATLAB,matlab
+MATLAB,the mathworks matlab
+MATLAB,the mathworks matlab software
+JSON,json
+JSON,javascript object notation
+JSON,javascript object notation json
+S3,s3
+S3,amazon simple storage service s3
+SageMaker,sagemaker
+SageMaker,amazon web services aws sagemaker
+SageMaker,aws sagemaker
+Amazon EC2,ec2
+Amazon EC2,amazon elastic compute cloud ec2
+Amazon Redshift,amazon redshift
+Apache Hadoop,apache hadoop
+Apache Spark,apache spark
+PySpark,pyspark
+Apache Kafka,apache kafka
+Apache Hive,apache hive
+Apache Airflow,apache airflow
+Apache Cassandra,apache cassandra
+Apache Pig,apache pig
+Apache MXNet,apache mxnet
+BigQuery,bigquery
+Snowflake,snowflake
+Databricks,databricks
+NoSQL,nosql
+Jupyter,jupyter
+Jupyter,jupyter software
+Keras,keras
+XGBoost,xgboost
+SciPy,scipy
+spaCy,spacy
+MLflow,mlflow
+MLflow,mlflow software
+Kubeflow,kubeflow
+Neo4j,neo4j
+Linux,linux
+UNIX,unix
+Bash,bash
+Shell Script,shell script
+Shell Script,shell scripting
+C,c
+Go,go
+Perl,perl
+Ruby,ruby
+Scala,scala
+Jenkins,jenkins
+Jenkins,jenkins ci
+Elasticsearch,elasticsearch
+Jira,jira
+Jira,atlassian jira
+Confluence,confluence
+Confluence,atlassian confluence
+Splunk,Splunk Enterprise
+Splunk,splunk
+SPSS,spss
+SPSS,ibm spss statistics
+SAS,sas
+SAS,sas software
+Stata,stata
+Stata,statacorp stata
+QlikView,qlikview
+QlikView,qlik tech qlikview
+Looker,looker
+Looker,google looker analytics
+Alteryx,alteryx
+Alteryx,alteryx software
+GIS,gis
+GIS,geographic information system
+GIS,geographic information systems
+Reporting,reporting software
+Statistics,statistical software
+Mathematics,mathematical software
+MIS,management information systems
+MIS,management information systems mis
+ChatGPT,chatgpt
+ChatGPT,openai chatgpt

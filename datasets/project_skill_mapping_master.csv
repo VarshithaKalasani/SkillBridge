@@ -1,0 +1,67 @@
+project_id,project_title,description,skills_taught,target_roles,difficulty,est_time_weeks
+P001,Personal Portfolio Website,Build a responsive personal portfolio site from scratch.,HTML;CSS;JavaScript;Git,Frontend Developer,Beginner,1
+P002,To-Do List App with Local Storage,Create a task manager that persists data in the browser.,JavaScript;HTML;CSS;DOM Manipulation,Frontend Developer,Beginner,1
+P003,Responsive Landing Page with Tailwind,Design a fully responsive marketing landing page.,HTML;CSS;Tailwind CSS;Responsive Design,Frontend Developer;UI/UX Developer,Beginner,1
+P004,React E-commerce Product Catalog,Build a product listing and filtering interface in React.,React;JavaScript;REST API;CSS,Frontend Developer,Intermediate,2
+P005,REST API with JWT Authentication,Design a secure REST API with token-based authentication.,Node.js;Express.js;MongoDB;JWT;REST API,Backend Developer,Intermediate,2
+P006,Blog Platform with User Authentication,Build a blogging platform with login and post management.,Django;Python;PostgreSQL;REST API,Backend Developer,Intermediate,3
+P007,Library Management System,Develop a system to manage book inventory and lending.,Java;Spring Boot;MySQL;REST API,Backend Developer,Intermediate,3
+P008,Real-Time Chat Application,Build a chat app with live messaging using WebSockets.,Socket.io;Node.js;React;WebSockets,Full Stack Developer,Intermediate,2
+P009,Task Management Web App,Build a full-stack Kanban-style task manager.,React;Node.js;MongoDB;REST API;JWT,Full Stack Developer,Intermediate,3
+P010,Online Bookstore Platform,Develop a full e-commerce platform for books.,React;Django;PostgreSQL;REST API,Full Stack Developer,Advanced,4
+P011,Customer Churn Prediction,Predict customer churn using classification models.,Python;Pandas;Scikit-learn;Classification,Data Scientist,Intermediate,2
+P012,House Price Prediction Model,Predict housing prices using regression techniques.,Python;Pandas;Scikit-learn;Regression,Data Scientist;Data Analyst,Beginner,2
+P013,Exploratory Data Analysis Dashboard,Analyze and visualize a real-world dataset.,Python;Pandas;Matplotlib;Seaborn;Data Visualization,Data Analyst,Beginner,2
+P014,SQL-Based Sales Analytics Dashboard,Build a sales dashboard using SQL and BI tools.,SQL;Power BI;Data Visualization,Data Analyst;Business Analyst,Intermediate,2
+P015,Sentiment Analysis Web App,Classify text sentiment and serve it via a web app.,Python;NLTK;spaCy;Flask;NLP,ML Engineer;Data Analyst,Intermediate,2
+P016,Image Classification with CNN,Build a convolutional neural network for image recognition.,Python;TensorFlow;Keras;Deep Learning,ML Engineer,Advanced,3
+P017,Chatbot Using NLP,Develop a rule-based or intent-based chatbot.,Python;spaCy;NLP;Flask;Rasa,ML Engineer,Intermediate,3
+P018,Movie Recommendation Engine,Build a content-based recommendation system.,Python;Pandas;Scikit-learn;Cosine Similarity,ML Engineer;Data Scientist,Intermediate,3
+P019,Data Pipeline with ETL,Build an automated ETL pipeline for structured data.,Python;SQL;Apache Airflow;PostgreSQL,Data Engineer,Advanced,3
+P020,Data Warehouse with Star Schema,Design and populate a data warehouse for analytics.,SQL;PostgreSQL;ETL;Data Modeling,Data Engineer;Database Administrator,Advanced,4
+P021,Containerized Microservice Deployment,Containerize and deploy a microservice using Docker.,Docker;Docker Compose;CI/CD;Linux,DevOps Engineer;Backend Developer,Intermediate,2
+P022,CI/CD Pipeline with GitHub Actions,Automate build and deployment using GitHub Actions.,Git;GitHub Actions;Docker;CI/CD,DevOps Engineer,Intermediate,2
+P023,Cloud-Deployed Full Stack App,Deploy a full-stack application on a cloud platform.,AWS;Docker;CI/CD;React;Node.js,Full Stack Developer;Cloud Engineer,Advanced,4
+P024,Infrastructure as Code with Terraform,Provision cloud infrastructure using Terraform scripts.,Terraform;AWS;Linux;CI/CD,Cloud Engineer;DevOps Engineer,Advanced,3
+P025,Automated Testing Suite for Web App,Write automated UI and unit tests for a web application.,Selenium;PyTest;CI/CD,QA Engineer;Backend Developer,Intermediate,2
+P026,API Testing Framework,Build an automated framework for testing REST APIs.,Postman;PyTest;REST API;CI/CD,QA Engineer,Intermediate,2
+P027,Vulnerability Scanner Tool,Build a basic tool to scan for common security vulnerabilities.,Python;Cybersecurity;Network Security,Cybersecurity Analyst,Advanced,3
+P028,Secure Login System with 2FA,Implement a login system with two-factor authentication.,Node.js;Express.js;JWT;OAuth;Cybersecurity,Backend Developer;Cybersecurity Analyst,Intermediate,2
+P029,Android Expense Tracker App,Build a native Android app to track daily expenses.,Kotlin;SQLite;Android Studio,Android Developer,Intermediate,3
+P030,Cross-Platform Notes App with Firebase,Build a notes app that syncs across devices using Firebase.,Flutter;Dart;Firebase,Mobile Developer,Intermediate,2
+P031,Fraud Detection System,Detect fraudulent transactions using classification models.,Python;Pandas;Scikit-learn;Feature Engineering;Classification,Data Scientist,Intermediate,3
+P032,Resume Screening System,Rank resumes using NLP.,Python;spaCy;NLP;Flask,ML Engineer;HR Analytics,Intermediate,3
+P033,Stock Price Forecasting,Forecast stock prices using time-series models.,Python;Pandas;Prophet;Time Series,Data Scientist,Intermediate,3
+P034,Network Intrusion Detection,Detect malicious network traffic.,Python;Scikit-learn;Cybersecurity;Network Security,Cybersecurity Analyst,Advanced,4
+P035,Log Analytics Dashboard,Analyze server logs and visualize incidents.,Python;ELK Stack;SQL;Data Visualization,DevOps Engineer,Intermediate,3
+P036,Food Delivery App,Build a full-stack food ordering platform.,React;Node.js;MongoDB;REST API,Full Stack Developer,Advanced,4
+P037,Ride Booking System,Develop ride booking with maps integration.,React;Node.js;MongoDB;Google Maps API,Full Stack Developer,Advanced,4
+P038,Employee Attendance System,Track attendance with authentication.,Java;Spring Boot;MySQL;JWT,Backend Developer,Intermediate,3
+P039,Network Monitoring Dashboard,Visualize infrastructure health metrics.,Grafana;Prometheus;Docker;Linux,DevOps Engineer,Intermediate,3
+P040,Android Expense Manager,Create an Android expense tracking app.,Kotlin;SQLite;Android Studio,Android Developer,Intermediate,3
+P041,Flutter Notes App,Cross-platform note-taking app.,Flutter;Dart;Firebase,Mobile Developer,Intermediate,2
+P042,E-Learning Platform,Build LMS with authentication and quizzes.,React;Node.js;MongoDB;JWT,Full Stack Developer,Advanced,4
+P043,URL Shortener Service,Implement scalable URL shortening.,Java;Spring Boot;Redis;REST API,Backend Developer,Intermediate,2
+P044,File Sharing Platform,Secure cloud file sharing.,Node.js;Express.js;AWS S3;JWT,Backend Developer,Intermediate,3
+P045,Customer Segmentation,Cluster customers for marketing.,Python;Pandas;Scikit-learn;Clustering,Data Scientist,Intermediate,2
+P046,Traffic Prediction System,Predict traffic congestion from sensor data.,Python;XGBoost;Pandas;GeoPandas,ML Engineer,Advanced,4
+P047,IoT Sensor Dashboard,Monitor IoT devices in real time.,MQTT;Node.js;React;MongoDB,IoT Developer,Intermediate,3
+P048,CI/CD for Kubernetes,Deploy automated Kubernetes pipeline.,Docker;Kubernetes;GitHub Actions;Helm,DevOps Engineer,Advanced,4
+P049,Fake News Detection,Classify fake news articles.,Python;Transformers;NLP;PyTorch,ML Engineer,Advanced,4
+P050,Retail Sales Forecast,Forecast sales using historical data.,Python;Pandas;Time Series;XGBoost,Data Analyst;Data Scientist,Intermediate,3
+project_id,project_title,description,skills_taught,target_roles,difficulty,est_time_weeks
+P051,Big Data Analytics Pipeline,"Build a scalable data processing pipeline for analyzing large datasets using distributed computing.","Apache Hadoop;Apache Spark;Python;SQL;Git;Data Analysis","Data Scientist;Data Engineer",Advanced,6
+P052,Spark Data Processing System,"Process and analyze large datasets using Apache Spark and PySpark to generate useful insights.","Apache Spark;PySpark;Python;SQL;Pandas;Data Analysis","Data Scientist;Data Engineer",Intermediate,5
+P053,Azure Data Analytics Platform,"Build a cloud-based analytics solution using Microsoft Azure to store, process and analyze data.","Azure;Python;SQL;Data Analysis;Data Visualization","Data Scientist;Data Engineer",Intermediate,5
+P054,Excel Business Analytics Dashboard,"Create an interactive analytics dashboard using Excel to clean, analyze and visualize business data.","Excel;Data Analysis;Data Visualization;Statistics","Data Scientist;Data Analyst",Beginner,3
+P055,Power BI Data Analytics Dashboard,"Build an interactive Power BI dashboard for analyzing business and operational data.","Power BI;SQL;Data Analysis;Data Visualization;Excel","Data Scientist;Data Analyst",Beginner,3
+P056,Machine Learning with PyTorch,"Develop machine learning and deep learning models using PyTorch for classification and prediction.","PyTorch;Python;Machine Learning;Deep Learning;NumPy;Pandas","Data Scientist;Machine Learning Engineer",Intermediate,5
+P057,Deep Learning with TensorFlow,"Build and train deep learning models using TensorFlow for real-world prediction problems.","TensorFlow;Python;Deep Learning;Machine Learning;NumPy;Pandas","Data Scientist;Machine Learning Engineer",Intermediate,5
+P058,Data Science with R,"Perform statistical analysis, data preprocessing and predictive modeling using R.","R;Statistics;Data Analysis;Machine Learning;Data Visualization","Data Scientist;Data Analyst",Intermediate,4
+P059,Data Analytics with Tableau,"Create interactive Tableau dashboards to explore datasets and communicate analytical insights.","Tableau;Data Analysis;Data Visualization;SQL;Statistics","Data Scientist;Data Analyst",Beginner,3
+P060,Cloud Data Warehouse with Snowflake,"Build a cloud data warehouse solution for storing and analyzing structured datasets using Snowflake.","Snowflake;SQL;Python;Data Analysis;AWS","Data Scientist;Data Engineer",Intermediate,5
+P061,C++ Data Processing Application,"Develop a high-performance data processing application using C++ with efficient algorithms and data structures.","C++;Data Structures;Algorithms;Git","Data Scientist;Software Developer",Intermediate,4
+P062,Statistical Analysis with SAS,"Perform statistical analysis and predictive modeling on structured datasets using SAS.","SAS;Statistics;Data Analysis;Machine Learning","Data Scientist;Data Analyst",Intermediate,4
+P063,Big Data ETL Pipeline,"Design an ETL pipeline for collecting, transforming and processing large datasets using Hadoop and Spark.","Apache Hadoop;Apache Spark;Apache Airflow;Python;SQL","Data Scientist;Data Engineer",Advanced,6
+P064,Cloud Machine Learning with Azure,"Develop and deploy a machine learning workflow using Microsoft Azure cloud services.","Azure;Python;Machine Learning;Scikit-learn;Git","Data Scientist;Machine Learning Engineer",Advanced,6
+P065,Data Science Visualization Suite,"Analyze a real-world dataset and create visual reports using Excel, Power BI and Tableau.","Excel;Power BI;Tableau;Data Analysis;Data Visualization","Data Scientist;Data Analyst",Intermediate,4

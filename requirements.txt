@@ -1,0 +1,8 @@
+Flask
+Flask-Cors
+Flask-JWT-Extended
+Werkzeug
+pandas
+joblib
+scikit-learn
+xgboost
