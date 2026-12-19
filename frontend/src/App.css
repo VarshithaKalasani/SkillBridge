@@ -1167,3 +1167,208 @@ footer p {
   }
 
 }
+/* DONUT CHARTS */
+
+.donut-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.donut-card > p {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.donut-chart {
+  width: 170px;
+  height: 170px;
+  position: relative;
+}
+
+.donut-chart svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.donut-track {
+  fill: none;
+  stroke: #e8eaf0;
+  stroke-width: 13;
+}
+
+.donut-progress {
+  fill: none;
+  stroke: #6c63ff;
+  stroke-width: 13;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.8s ease;
+}
+
+.donut-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 25px;
+  font-weight: 700;
+  color: #25234a;
+}
+
+.donut-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  font-size: 12px;
+  color: #666;
+}
+
+.legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-dot.achieved {
+  background: #6c63ff;
+}
+
+.legend-dot.remaining {
+  background: #e8eaf0;
+  margin-left: 10px;
+}
+
+.donut-description {
+  margin-top: 12px;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* READINESS CARD */
+
+.readiness-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.readiness-card > p {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.readiness-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.readiness-indicator h3 {
+  font-size: 23px;
+  color: #25234a;
+  margin: 0;
+}
+
+.readiness-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.readiness-card small {
+  margin-top: 18px;
+  color: #777;
+  font-size: 12px;
+}
+/* PLACEMENT PREDICTION DONUT CHART */
+
+.placement-result {
+  background: #171717;
+  border-radius: 22px;
+  padding: 50px 30px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.placement-result-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.placement-result-content .small-title {
+  color: #a69aff;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.placement-result-content h3 {
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* Donut chart card */
+
+.placement-result .donut-card {
+  width: 100%;
+  max-width: 350px;
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  margin: 10px auto 25px;
+  box-shadow: none;
+}
+
+.placement-result .donut-card p {
+  color: #555;
+}
+
+.placement-result .donut-description {
+  color: #666;
+}
+
+.placement-result .donut-legend {
+  color: #555;
+}
+
+.placement-result .donut-value {
+  color: #171c55;
+}
+
+/* Prediction badge */
+
+.placement-result .prediction-badge {
+  margin-top: 5px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: #30294e;
+  color: #b2a5ff;
+  font-weight: 600;
+}
+
+.placement-result .prediction-text {
+  color: #ddd;
+  max-width: 500px;
+  line-height: 1.7;
+  margin-top: 20px;
+}

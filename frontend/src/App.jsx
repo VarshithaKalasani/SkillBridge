@@ -10,6 +10,58 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
 ).toString();
 
 const API_URL = "http://127.0.0.1:5000";
+// DONUT CHART COMPONENT
+function DonutChart({ title, value, description }) {
+  const percentage = Math.min(
+    100,
+    Math.max(0, Number(value) || 0)
+  );
+
+  const radius = 65;
+  const circumference = 2 * Math.PI * radius;
+  const progress = (percentage / 100) * circumference;
+
+  return (
+    <div className="summary-card donut-card">
+      <p>{title}</p>
+
+      <div className="donut-chart">
+        <svg viewBox="0 0 160 160">
+          <circle
+            className="donut-track"
+            cx="80"
+            cy="80"
+            r={radius}
+          />
+
+          <circle
+            className="donut-progress"
+            cx="80"
+            cy="80"
+            r={radius}
+            strokeDasharray={`${progress} ${circumference}`}
+          />
+        </svg>
+
+        <div className="donut-value">
+          {percentage.toFixed(1)}%
+        </div>
+      </div>
+
+      <div className="donut-legend">
+        <span className="legend-dot achieved"></span>
+        Achieved
+
+        <span className="legend-dot remaining"></span>
+        Remaining
+      </div>
+
+      <small className="donut-description">
+        {description}
+      </small>
+    </div>
+  );
+}
 
 function App() {
   const [authMode, setAuthMode] = useState("login");
@@ -1033,46 +1085,36 @@ function App() {
 
           {/* SUMMARY */}
 
-          <div className="summary-grid">
 
-            <div className="summary-card">
+<div className="summary-grid">
 
-              <p>
-                Skill Match
-              </p>
+  <DonutChart
+    title="Skill Match"
+    value={result.skill_gap.match_percentage}
+    description="Your skills matched with the target job role."
+  />
 
-              <h3>
-                {result.skill_gap.match_percentage}%
-              </h3>
+  <DonutChart
+    title="Placement Probability"
+    value={result.placement.probability}
+    description="Your estimated probability of getting placed."
+  />
 
-            </div>
+  <div className="summary-card readiness-card">
+    <p>Readiness</p>
 
-            <div className="summary-card">
+    <div className="readiness-indicator">
+      <span className="readiness-dot"></span>
 
-              <p>
-                Placement Probability
-              </p>
+      <h3>{result.skill_gap.readiness}</h3>
+    </div>
 
-              <h3>
-                {result.placement.probability}%
-              </h3>
+    <small>
+      Your current placement preparation level.
+    </small>
+  </div>
 
-            </div>
-
-            <div className="summary-card">
-
-              <p>
-                Readiness
-              </p>
-
-              <h3>
-                {result.skill_gap.readiness}
-              </h3>
-
-            </div>
-
-          </div>
-
+</div>
           {/* DETECTED SKILLS */}
 
           <div className="result-card">
@@ -1255,36 +1297,39 @@ function App() {
 
           {/* PLACEMENT RESULT */}
 
-          <div className="placement-result">
+         {/* PLACEMENT RESULT */}
 
-            <div className="placement-result-content">
+<div className="placement-result">
 
-              <p className="small-title">
-                PLACEMENT PREDICTION
-              </p>
+  <div className="placement-result-content">
 
-              <h3>
-                Your Placement Probability
-              </h3>
+    <p className="small-title">
+      PLACEMENT PREDICTION
+    </p>
 
-              <div className="placement-number">
-                {result.placement.probability}%
-              </div>
+    <h3>
+      Your Placement Probability
+    </h3>
 
-              <div className="prediction-badge">
-                {result.placement.prediction}
-              </div>
+    <DonutChart
+      title="Placement Probability"
+      value={result.placement.probability}
+      description="Your estimated probability of getting placed."
+    />
 
-              <p className="prediction-text">
-                This prediction is based on the
-                academic and placement information
-                provided during the analysis.
-              </p>
+    <div className="prediction-badge">
+      {result.placement.prediction}
+    </div>
 
-            </div>
+    <p className="prediction-text">
+      This prediction is based on the
+      academic and placement information
+      provided during the analysis.
+    </p>
 
-          </div>
+  </div>
 
+</div>
         </section>
       )}
 
